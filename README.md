@@ -149,7 +149,7 @@ docker run -d -p 3001:3001 \
 
 ### 环境要求
 - Node.js 22（≥22.13）、24 或 26+（推荐 Node.js 24 LTS）
-- pnpm 12.15.0（由 `packageManager` 锁定）
+- pnpm 12.29.0（由 `packageManager` 锁定）
 
 TypeScript 固定为 6.0.3：当前 `typescript-eslint` 支持范围为 `<6.1.0`，待其支持 TypeScript 7 后再同步升级。
 

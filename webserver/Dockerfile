@@ -15,7 +15,7 @@ RUN apt-get update \
   && apt-get install -y --no-install-recommends python3 make g++ \
   && rm -rf /var/lib/apt/lists/*
 
-RUN corepack enable && corepack prepare pnpm@12.15.0 --activate
+RUN corepack enable && corepack prepare pnpm@12.29.0 --activate
 
 # Install workspace deps (copy package manifests first for better layer caching)
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
@@ -51,7 +51,7 @@ WORKDIR /deps
 # better-sqlite3 needs build tools
 RUN apk add --no-cache python3 make g++
 
-RUN corepack enable && corepack prepare pnpm@12.15.0 --activate
+RUN corepack enable && corepack prepare pnpm@12.29.0 --activate
 
 COPY --from=builder /app/pnpm-lock.yaml ./pnpm-lock.yaml
 COPY --from=builder /app/package.json ./package.json
